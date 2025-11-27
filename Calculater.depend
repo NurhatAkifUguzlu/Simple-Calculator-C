@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1764234872 source:c:\users\win10\desktop\c lessons\github\calculator\calculater\main.c
+	<stdio.h>
+	<stdlib.h>
+
